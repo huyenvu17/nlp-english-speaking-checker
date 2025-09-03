@@ -1,5 +1,5 @@
 """
-Robust Grammar Error Correction using rule-based approach
+Grammar Error Correction using rule-based approach
 """
 
 import re
@@ -10,7 +10,7 @@ logger = logging.getLogger(__name__)
 
 class GrammarCorrectionModel:
     """
-    Robust rule-based grammar correction for production use.
+    Rule-based grammar correction for production use.
     """
     
     def __init__(self, model_name: str = "robust-rule-based", device: Optional[str] = None):

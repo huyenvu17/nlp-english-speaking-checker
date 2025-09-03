@@ -1,6 +1,5 @@
 """
 Speech-to-Text Model Wrapper
-Enhanced version of the original transcriber.py with additional features
 """
 
 import torch
