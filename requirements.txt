@@ -1,0 +1,28 @@
+# Core AI & ML
+torch
+transformers
+
+# Web Interface
+gradio
+
+# Audio Processing
+soundfile
+librosa
+ffmpeg-python
+pydub
+
+# Data Processing
+numpy
+pandas
+scipy
+requests
+
+# NLP
+nltk
+
+# Development & Notebooks
+jupyter
+matplotlib
+seaborn
+scikit-learn
+tqdm
