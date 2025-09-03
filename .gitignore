@@ -26,10 +26,6 @@ venv/
 env/
 ENV/
 
-# Jupyter Notebook
-.ipynb_checkpoints
-*.ipynb
-
 # Models and Data
 data/
 logs/
@@ -72,8 +68,4 @@ flagged/
 # Docker
 .dockerignore
 docker-compose.override.yml
-
-# Test files
-test_*.py
-
 .cursor
