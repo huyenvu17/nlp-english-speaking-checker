@@ -31,7 +31,6 @@ ENV/
 *.ipynb
 
 # Models and Data
-models/
 data/
 logs/
 *.pth

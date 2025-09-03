@@ -118,10 +118,7 @@ Audio Input → Preprocessing → STT → Post-processing → GEC → Output
 
 ## 🔄 Luồng hoạt động (Workflow)
 
-### **1. Khởi động ứng dụng**
-```bash
-python run_app.py
-```
+### **1. Khởi động ứng dụng (Xem phần quy trình cài đặt)**
 - ✅ Kiểm tra environment
 - ✅ Tạo thư mục cần thiết
 - ✅ Cài đặt FFmpeg (nếu cần)

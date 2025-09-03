@@ -1,7 +1,0 @@
--r ../requirements.txt
-# Training-specific
-datasets
-wandb
-scikit-learn
-opendatasets
-kagglehub
